@@ -1,0 +1,14 @@
+# Learn more about configuring your app at https://shopify.dev/docs/apps/tools/cli/configuration
+
+scopes = "read_products,write_products,read_orders,write_orders,read_inventory,write_inventory"
+
+[access_scopes]
+# use scopes above
+
+[auth]
+redirect_urls = [
+  "https://your-app.vercel.app/api/auth/shopify/callback"
+]
+
+[app_preview]
+# App preview configuration
